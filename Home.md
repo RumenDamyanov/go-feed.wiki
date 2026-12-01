@@ -8,11 +8,11 @@ The PHP and TypeScript packages cover the same job. Their method lists are in th
 
 ### 🚀 Getting started
 - 📦 **[Installation](Installation)** — The module and the adapters
-- ⚡ **[Quick Start](Quick-Start)** — `New`, `AddItem`, `RSS`
-- 📄 **[Formats](Formats)** — RSS, Atom, and JSON Feed
+- ⚡ **[Quick Start](Quick-Start)** — `New`, `AddItem`, `RSS`, `Atom`, and `JSONFeed`
+- 📄 **[Formats](Formats)** — RSS, Atom, and JSON Feed 1.1
 
 ### ✨ Features
-- 📝 **[Items](Items)** — Images, enclosures, and categories
+- 📝 **[Items](Items)** — Images, enclosures, and the JSON Feed field map
 
 ### 🔌 Integration
 - 🧩 **[Frameworks](Frameworks)** — Gin, Echo, Fiber, and Chi
