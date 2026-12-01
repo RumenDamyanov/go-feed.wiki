@@ -1,6 +1,6 @@
 # 📰 go-feed
 
-`go.rumenx.com/feed` builds RSS 2.0 and Atom 1.0 feeds. Build it with Go 1.26.10+ or 1.27.3+.
+`go.rumenx.com/feed` builds RSS 2.0, Atom 1.0, and JSON Feed 1.1. Build it with Go 1.26.10+ or 1.27.3+.
 
 The PHP and TypeScript packages cover the same job. Their method lists are in their own repositories.
 
@@ -9,7 +9,7 @@ The PHP and TypeScript packages cover the same job. Their method lists are in th
 ### 🚀 Getting started
 - 📦 **[Installation](Installation)** — The module and the adapters
 - ⚡ **[Quick Start](Quick-Start)** — `New`, `AddItem`, `RSS`
-- 📄 **[Formats](Formats)** — RSS and Atom
+- 📄 **[Formats](Formats)** — RSS, Atom, and JSON Feed
 
 ### ✨ Features
 - 📝 **[Items](Items)** — Images, enclosures, and categories

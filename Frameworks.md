@@ -10,6 +10,6 @@ r.GET("/feed.xml", ginadapter.Feed(func() *feed.Feed {
 }))
 ```
 
-`AtomFeed` serves Atom. `FeedWithFormat` chooses RSS or Atom from the request. The same three functions exist for Echo, Fiber, and Chi.
+`AtomFeed` serves Atom. `JSONFeed` serves JSON Feed 1.1 as `application/feed+json`. `FeedWithFormat` chooses RSS, Atom, or JSON from `?format=`. The same functions exist for Echo, Fiber, and Chi.
 
 Runnable servers are in `examples/frameworks/`.

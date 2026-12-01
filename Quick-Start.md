@@ -16,8 +16,15 @@ f.AddItem(feed.Item{
 })
 
 rss, err := f.RSS()
+if err != nil {
+    log.Fatal(err)
+}
+_ = rss
+
+f.SetFeedURL("https://example.com/feed.json")
+body, err := f.JSONFeed()
 ```
 
-`RSS` and `Atom` return `[]byte` and an error. There is no `Render` method.
+`RSS`, `Atom`, and `JSONFeed` return `[]byte` and an error. There is no `Render` method. `JSONFeed` writes JSON Feed 1.1. `SetFeedURL` sets `feed_url`.
 
 `Add` is the short form: title, description, link, author, and publication time.
